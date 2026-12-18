@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18 23:24 IST",
+ "updated": "2026-12-19 00:38 IST",
  "parts": {
   "daily": "ok",
   "deals_today": "ok",
   "deals_history": "ok",
-  "insider": "partial",
+  "insider": "ok",
   "announcements": "ok",
   "fiidii": "ok",
   "participant_oi": "ok",
