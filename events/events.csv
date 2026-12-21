@@ -1,21 +1,14 @@
 date,symbol,kind,text
-2026-12-11,883GS2041,ex,Interest Payment
-2026-12-11,MLKFOOD,ex,Interim Dividend - Rs 1.25 Per Share
-2026-12-11,PATANJALI,ex,Interim Dividend - Rs 1.25 Per Share
 2026-12-18,773GS2034,ex,Interest Payment
 2026-12-18,CAMLINFINE,ex,Rights 51:290 @ Premium Rs 73/-
 2026-12-18,CHOICEIN,ex,Bonus 1:1
 2026-12-21,813GS2045,ex,Interest Payment
 2026-12-22,923GS2043,ex,Interest Payment
-2026-12-22,BLS,board,"Fund Raising: To consider and evaluate the proposal for raising funds by way of issuance of fresh Equity Shares, Convertible Warrants, Optionally Convertible Debentures, Convertible Preference Shares and/or other securities, as may be permissible under applicable laws, on a preferential basis"
-2026-12-22,CANFINHOME,board,Dividend: To consider the proposal for declaration of Interim dividend for the FY 2026-27.
 2026-12-22,GAIL,ex,Interim Dividend - Rs 5 Per Share
-2026-12-22,PARKHOSPS,board,Fund Raising/Other business matters: To consider Fund Raising and other business matters
-2026-12-22,VAML,board,Buyback: To consider buyback for equity shares
 2026-12-23,AEROFLEX,board,Fund Raising/Other business matters: To consider Fund Raising and other business matters
 2026-12-23,ANSALAPI,board,"Financial Results: To consider and approve the financial results for the period ended September 30, 2026"
-2026-12-23,BOSCHLTD,ex,Bonus 3:1
 2026-12-23,BOSCHLTD,ex,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
+2026-12-23,BOSCHLTD,ex,Bonus 3:1
 2026-12-23,FCL,board,Other business matters: To consider other business matters for an Increase in Authorised Share Capital of the Company
 2026-12-23,INTEGRIS,board,"Financial Results: To consider and approve the financial results for the period ended September 30, 2026"
 2026-12-23,IOC,board,Dividend: To consider Interim dividend for financial year 2026-2027.
@@ -25,14 +18,24 @@ date,symbol,kind,text
 2026-12-23,SWARA,board,"Financial Results: To consider and approve the financial results for the quarter and half year ended September 30, 2026"
 2026-12-23,VINEETLAB,board,Fund Raising/Other business matters: To consider Fund Raising and other business matters
 2026-12-24,679GS2029,ex,Interest Payment
+2026-12-24,BEDMUTHA,board,"Other business matters: To consider and provide in principal approval for fund raising via issue of equity or convertible securities , debentures , bank loan etc"
 2026-12-24,IRCON,board,"Dividend: Considering , Approval And Declaration Of Interim Dividend, If Any, For The Financial Year 2026-27"
 2026-12-24,MATANGI,board,"Financial Results: To consider and approve the financial results for the period ended September 30, 2026"
+2026-12-24,RVNL,board,"Dividend: To consider, approve and declare Interim Dividend for FY 2026-27"
+2026-12-24,SBCL,ex,Bonus 2:1
+2026-12-24,SPANDANA,board,"Fund Raising: The Meeting of the Management Committeeof the Board of Directors of Spandana Sphoorty Financial Limited is scheduled to be held on Thursday,December 24, 2026, inter-alia to consider and approve, the issue and offer of Non-Convertible Debentures on private placement basis."
+2026-12-24,SUDARSCHEM,board,Buyback: To consider buyback for equity shares
+2026-12-28,IRCTC,board,"Dividend: (I) Prior intimation of meeting of the Board of Directors scheduled to be held on Monday, December 28, 2026 for consideration of declaration of Interim Dividend for FY 2026-27, if any & record date thereof; and (II)   Intimation regarding closure of Trading Window."
+2026-12-28,SILGO,board,Other business matters: To consider other business matters
 2026-12-30,MILEGEARS,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended September 30, 2026 and other business matters"
 2027-01-04,PATANJALI,board,Buyback: To consider buyback for equity shares
+2027-01-12,HCLTECH,board,"Financial Results/Dividend: To consider and approve the financial results for the period ended December 31, 2026 and dividend"
 2027-01-13,INFY,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
+2027-01-16,HDFCBANK,board,"Financial Results: To consider and approve the unaudited standalone and consolidated financial results for the quarter and nine months ended December 31, 2026"
 2027-01-16,INDIACEM,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-01-18,ULTRACEMCO,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-21,UTIAMC,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
+2027-01-22,CIPLA,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-22,COFORGE,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-22,MASTEK,board,"Financial Results: To consider and approve Consolidated and Standalone Unaudited Financial Results of the Company as per Indian Accounting Standards (IndAS) for the third quarter and nine months ending December 31, 2026"
 2027-01-28,BIKAJI,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and to approve Scheme of Amalgamation of Petunt Food Processors Private Limited, Wholly-Owned Subsidiary with the Bikaji Foods International Limited"
