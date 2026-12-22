@@ -22,6 +22,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - run: python fetch_nse.py
+      - run: python scan_nse.py      # scanners + Nifty 500 company figures (Screener.in, a batch per run)
       - name: Save to the repository
         run: |
           git config user.name "ekdost-nse-bot"
