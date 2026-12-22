@@ -550,6 +550,7 @@ except Exception as e:
 
 # ---- industry of each share (NSE index lists: Company Name, Industry, Symbol) ----
 IND = {}
+N500 = []                                         # Nifty 500 members, for the scanners (scan_nse.py)
 for u in ("https://nsearchives.nseindia.com/content/indices/ind_niftytotalmarket_list.csv",
           "https://nsearchives.nseindia.com/content/indices/ind_nifty500list.csv",
           "https://nsearchives.nseindia.com/content/indices/ind_niftymicrocap250_list.csv"):
@@ -563,6 +564,8 @@ for u in ("https://nsearchives.nseindia.com/content/indices/ind_niftytotalmarket
     if "symbol" not in head or "industry" not in head:
         continue
     si, ii = head.index("symbol"), head.index("industry")
+    if "nifty500" in u:
+        N500 = [[f[si].strip().upper(), f[ii].strip()] for f in rows[1:] if len(f) > max(si, ii) and f[si].strip()]
     for f in rows[1:]:
         if len(f) > max(si, ii) and f[si].strip() and f[si].strip().upper() not in IND:
             IND[f[si].strip().upper()] = f[ii].strip()
@@ -571,6 +574,12 @@ if IND:
         w = csv.writer(f); w.writerow(["symbol", "industry"])
         for k in sorted(IND):
             w.writerow([k, IND[k]])
+if len(N500) > 400:
+    with open("meta/nifty500.csv", "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["symbol", "industry"])
+        for x in sorted(N500):
+            w.writerow(x)
+STATUS["nifty500"] = "ok" if len(N500) > 400 else ("kept old list" if os.path.exists("meta/nifty500.csv") else "blocked")
 STATUS["industry"] = "ok" if IND else ("kept old list" if os.path.exists("meta/industry.csv") else "blocked")
 print("industry list:", len(IND))
 
