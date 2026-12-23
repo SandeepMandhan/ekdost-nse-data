@@ -5,8 +5,8 @@ date,symbol,kind,text
 2026-12-21,813GS2045,ex,Interest Payment
 2026-12-22,923GS2043,ex,Interest Payment
 2026-12-22,GAIL,ex,Interim Dividend - Rs 5 Per Share
-2026-12-23,BOSCHLTD,ex,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
 2026-12-23,BOSCHLTD,ex,Bonus 3:1
+2026-12-23,BOSCHLTD,ex,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
 2026-12-24,679GS2029,ex,Interest Payment
 2026-12-24,BEDMUTHA,board,"Other business matters: To consider and provide in principal approval for fund raising via issue of equity or convertible securities , debentures , bank loan etc"
 2026-12-24,IRCON,board,"Dividend: Considering , Approval And Declaration Of Interim Dividend, If Any, For The Financial Year 2026-27"
@@ -15,12 +15,13 @@ date,symbol,kind,text
 2026-12-24,SBCL,ex,Bonus 2:1
 2026-12-24,SPANDANA,board,"Fund Raising: The Meeting of the Management Committeeof the Board of Directors of Spandana Sphoorty Financial Limited is scheduled to be held on Thursday,December 24, 2026, inter-alia to consider and approve, the issue and offer of Non-Convertible Debentures on private placement basis."
 2026-12-24,SUDARSCHEM,board,Buyback: To consider buyback for equity shares
-2026-12-25,BFUTILITIE,board,"Financial Results: To consider and approve the Unaudited Consolidated financial results for the period ended September 30, 2026"
+2026-12-25,BFUTILITIE,board,"Financial Results: To consider and approve the Unaudited Consolidated financial results for the period ended Jun 30, 2026"
 2026-12-25,MEHTAHITEC,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended September 30, 2026 and other business matters"
 2026-12-28,HIMATSEIDE,board,Fund Raising: To consider and approve the raising of funds by way of issuance of any eligible securities through one or more permissible modes.
 2026-12-28,IRCTC,board,"Dividend: (I) Prior intimation of meeting of the Board of Directors scheduled to be held on Monday, December 28, 2026 for consideration of declaration of Interim Dividend for FY 2026-27, if any & record date thereof; and (II)   Intimation regarding closure of Trading Window."
 2026-12-28,SILGO,board,Other business matters: To consider other business matters
 2026-12-28,VIVIMEDLAB,board,"Financial Results: To consider and approve the financial results for the period ended Jun 30, 2026"
+2026-12-30,83GS2042,ex,Interest Payment
 2026-12-30,MILEGEARS,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended September 30, 2026 and other business matters"
 2026-12-30,MMP,board,"Other business matters: Pursuant to the Regulation 29 and other applicable regulations of SEBI (Listing Obligation and Disclosure Requirement) Regulations, 2015 including related amendments thereto; we hereby inform you that the meeting of the Board of Directors of the company is scheduled to be hel"
 2026-12-30,TECILCHEM,board,Other business matters: To consider other business matters
@@ -35,6 +36,7 @@ date,symbol,kind,text
 2027-01-16,INDIACEM,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-01-18,MANOMAY,board,"Bonus/Other business matters: To consider bonus and other business matters  a proposal for issue of Bonus shares and any other business as Board deem fit to discuss, with the permission of the Chairman."
 2027-01-18,ULTRACEMCO,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
+2027-01-19,LTTS,board,"Financial Results: Board Meeting Intimation for Consideration and Approval of Unaudited Standalone and Consolidated Financial Results for the quarter and Nine Months Ending December 31, 2026."
 2027-01-21,DRREDDY,board,"Financial Results: To consider and approve the Unaudited Standalone andConsolidated Financial Results of the Company for the quarter ending on December 31, 2026."
 2027-01-21,UTIAMC,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-01-22,CIPLA,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
@@ -43,6 +45,8 @@ date,symbol,kind,text
 2027-01-23,INDUSINDBK,board,"Financial Results: IndusInd Bank Limited has informed NSE that the meeting of the Board of Directors of the Company is scheduled on 23/01/2027, inter alia, to consider and approve Unaudited Consolidated and Standalone Financial Results for the quarter and nine-months ending December 31, 2026"
 2027-01-28,BIKAJI,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and to approve Scheme of Amalgamation of Petunt Food Processors Private Limited, Wholly-Owned Subsidiary with the Bikaji Foods International Limited"
 2027-01-28,MAHLIFE,board,"Financial Results/Other business matters: To, inter-alia, consider and approve the the Unaudited Standalone and Consolidated Financial Results of the Company for the Third Quarter and Nine months ending 31 December 2026 and other business matters."
+2027-01-29,BBL,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
+2027-01-29,DABUR,board,"Financial Results: To consider and approve the Un-audited financial results for the quarter and nine months ending on December 31, 2026"
 2027-02-02,M&M,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-02-03,BOSCHLTD,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-02-10,MINDTECK,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
