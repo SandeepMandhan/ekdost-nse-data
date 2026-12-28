@@ -11,6 +11,7 @@ date,symbol,kind,text
 2026-12-24,SBCL,ex,Bonus 2:1
 2026-12-29,CANFINHOME,ex,Interim Dividend - Rs 8.50 Per Share
 2026-12-29,GTECJAINX,board,Other business matters: To consider other business matters
+2026-12-29,VAML,ex,Buy Back
 2026-12-30,83GS2042,ex,Interest Payment
 2026-12-30,GOODLUCK,board,Other business matters: inter alia to consider other business matters:1. Scheme of Amalgamation of Goodluck Defence and Aerospace Limited and Goodluck Green Energy Limited with Goodluck India Limited and other connected matter.2. Any other item.
 2026-12-30,IOC,ex,Interim Dividend - Rs 3 Per Share
@@ -22,9 +23,12 @@ date,symbol,kind,text
 2026-12-30,TECILCHEM,board,Other business matters: To consider other business matters
 2026-12-30,UJINPHARMA,board,"Financial Results: To consider and approve the financial results for the period ended September 30, 2026"
 2026-12-30,YESBANK,board,"Fund Raising: Prior intimation under Regulation 29(1)(d) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended ( SEBI Listing Regulations ) for the Board Meeting to be held on December 30, 2026."
+2026-12-31,IRCON,ex,Interim Dividend - Rs 2 Per Share
+2026-12-31,RVNL,ex,Interim Dividend - Re 1 Per Share
 2026-12-31,SRGHFL,board,"Financial Results: To consider and approve the financial results for the period ended September 30, 2026"
 2027-01-04,PATANJALI,board,Buyback: To consider buyback for equity shares
 2027-01-07,PRISMOYO,board,"Financial Results: To consider and approve the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026, along with the Limited Review Report thereon."
+2027-01-08,PLASTIBLEN,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-08,STYLAMIND,ex,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
 2027-01-11,CRAMC,board,"Financial Results: Canara Robeco Asset Management Company Limited has informed the Exchange about Board Meeting to be held on January 11, 2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the quarter and nine months ended December 31, 2026."
 2027-01-11,KOHINOOR,board,Fund Raising/Other business matters: To consider Fund Raising and other business matters
@@ -54,14 +58,17 @@ date,symbol,kind,text
 2027-01-23,INDUSINDBK,board,"Financial Results: IndusInd Bank Limited has informed NSE that the meeting of the Board of Directors of the Company is scheduled on 23/01/2027, inter alia, to consider and approve Unaudited Consolidated and Standalone Financial Results for the quarter and nine-months ending December 31, 2026"
 2027-01-23,KOTAKBANK,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-25,CAMS,board,"Financial Results/Dividend: To consider and approve the financial results for the quarter ended December 31, 2026 and dividend"
+2027-01-25,MAHLOG,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-01-27,SHREDIGCEM,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-28,BIKAJI,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and to approve Scheme of Amalgamation of Petunt Food Processors Private Limited, Wholly-Owned Subsidiary with the Bikaji Foods International Limited"
 2027-01-28,MAHLIFE,board,"Financial Results/Other business matters: To, inter-alia, consider and approve the the Unaudited Standalone and Consolidated Financial Results of the Company for the Third Quarter and Nine months ending 31 December 2026 and other business matters."
 2027-01-28,MEDPLUS,board,"Financial Results: Intimation of Board Meeting under Regulation 29 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (""SEBI LODR"")"
+2027-01-28,MHRIL,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-28,NAVINFLUOR,board,"Financial Results: Pursuant to Regulation 29 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015,this is to inform you that a Meeting of the Board of Directors of the Company is scheduled to be heldon Thursday, January 28, 2027, inter-alia, to consider, approve and take on re"
 2027-01-28,TTKPRESTIG,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-29,BBL,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-29,DABUR,board,"Financial Results: To consider and approve the Un-audited financial results for the quarter and nine months ending on December 31, 2026"
+2027-01-29,EXIDEIND,board,Financial Results: To consider and approve the unaudited financial results of the Company for the quarter and nine months ending 31st December 2026
 2027-01-29,NESTLEIND,board,"Financial Results: To consider and approve the unaudited financial results for the period ended December 31, 2026"
 2027-01-30,PAKKA,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-02-02,LALPATHLAB,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
@@ -72,5 +79,6 @@ date,symbol,kind,text
 2027-02-05,TVTODAY,board,"Financial Results: To Consider and Approve the Un-audited Financial Results for the Third Quarter and Nine Months ending on December 31, 2026"
 2027-02-10,BASF,board,"Financial Results: To consider and approve the financial results for the period ended December 31st, 2026"
 2027-02-10,ENDURANCE,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
+2027-02-10,MFSL,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-02-10,MINDTECK,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-02-12,HINDALCO,board,"Financial Results: To inter-alia consider and approve the Unaudited Financial results of the Company for the Quarter and nine months ending December 31, 2026."
