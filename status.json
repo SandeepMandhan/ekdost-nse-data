@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 15:36 IST",
+ "updated": "2026-12-29 04:30 IST",
  "parts": {
   "daily": "ok",
   "deals_today": "ok",
@@ -15,7 +15,10 @@
   "industry": "ok",
   "events": "ok",
   "fo": "ok",
-  "pledge": "kept old list",
-  "fmv_2018": "ok"
+  "pledge": "ok",
+  "pledge_fields": "broadcastDt,comName,compBroadcastDate,disclosureFromDate,disclosureToDate,nbfcNonPromoShare,nbfcPromoShare,noOfPledgeShare,noOfSecPledgeShare,numSharesPledged,percPromoterHolding,percPromoterShares,percSharesPledged,percTotShares,sharesCollateral,shp,totDematShares,totIssuedShares,totPromoterHolding",
+  "fmv_2018": "ok",
+  "scanners": "ok",
+  "fundamentals": "ok (495 of 500 shares)"
  }
 }
