@@ -1,20 +1,24 @@
 {
- "updated": "2026-12-30 15:09 IST",
+ "updated": "2026-12-31 01:25 IST",
  "parts": {
   "daily": "ok",
+  "deals_today": "ok",
   "deals_history": "ok",
   "insider": "ok",
-  "announcements": "blocked",
-  "fiidii": "blocked",
+  "announcements": "ok",
+  "fiidii": "ok",
   "participant_oi": "ok",
-  "symbol_changes": "kept old list",
-  "corp_actions": "kept old list",
+  "symbol_changes": "ok",
+  "corp_actions": "ok",
   "breadth": "ok",
-  "nifty500": "kept old list",
-  "industry": "kept old list",
-  "events": "blocked",
+  "nifty500": "ok",
+  "industry": "ok",
+  "events": "ok",
   "fo": "ok",
-  "pledge": "kept old list",
-  "fmv_2018": "ok"
+  "pledge": "ok",
+  "pledge_fields": "broadcastDt,comName,compBroadcastDate,disclosureFromDate,disclosureToDate,nbfcNonPromoShare,nbfcPromoShare,noOfPledgeShare,noOfSecPledgeShare,numSharesPledged,percPromoterHolding,percPromoterShares,percSharesPledged,percTotShares,sharesCollateral,shp,totDematShares,totIssuedShares,totPromoterHolding",
+  "fmv_2018": "ok",
+  "scanners": "ok",
+  "fundamentals": "ok (495 of 500 shares)"
  }
 }
