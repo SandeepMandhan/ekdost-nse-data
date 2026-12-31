@@ -1,5 +1,4 @@
 date,symbol,kind,text
-2026-12-21,813GS2045,ex,Interest Payment
 2026-12-22,923GS2043,ex,Interest Payment
 2026-12-22,GAIL,ex,Interim Dividend - Rs 5 Per Share
 2026-12-23,BOSCHLTD,ex,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
@@ -13,16 +12,14 @@ date,symbol,kind,text
 2026-12-30,IOC,ex,Interim Dividend - Rs 3 Per Share
 2026-12-31,IRCON,ex,Interim Dividend - Rs 2 Per Share
 2026-12-31,RVNL,ex,Interim Dividend - Re 1 Per Share
-2027-01-01,HEGAM,board,"Financial Results: To consider and approve the financial results for the period ended September 30, 2026"
 2027-01-01,IRCTC,ex,Interim Dividend - Rs 6/- Per Share
 2027-01-01,KAMAHOLD,ex,Buy Back
-2027-01-01,STYLEBAAZA,board,Stock Split/Fund Raising: To consider stock split of equity shares and Fund Raising
-2027-01-01,TFL,board,Fund Raising: To consider Fund Raising through the issuance of Non Convertible Debentures
 2027-01-02,BKMINDST,board,Other business matters: To consider fixing the date of 10th Annual General Meeting (Post CIRP)
 2027-01-02,GUJVICTORY,board,"Financial Results: To consider and approve the unaudited standalone and consolidated financial results for the quarter ended September 30, 2026"
 2027-01-02,TARC,board,Fund Raising/Other business matters: To consider Fund Raising and other business matters
 2027-01-04,MAHESHWARI,board,Other business matters: To consider other business matters
 2027-01-04,PATANJALI,board,Buyback: To consider buyback for equity shares
+2027-01-05,VIPIND,board,"Fund Raising: This is further to our intimation on the outcome of the meeting of the Board of Directors of the Company ( Board ) dated December 3, 2026, wherein the issue of fully paid-up equity shares of face value of &#8377;2 each of the Company as decided by the Board by way of a rights issue for"
 2027-01-06,TIPSFILMS,board,"Financial Results: To consider and approve the unaudited financial results for the quarter ended December 31, 2026"
 2027-01-07,ANANDRATHI,board,"Financial Results: i. To consider and approve and take on record the Unaudited standalone and consolidated financial results of the Company for the Third quarter and Nine months ended 31st December, 2026 after these results are reviewed by the Audit Committee of the Board.ii. Any other matter with p"
 2027-01-07,PRISMOYO,board,"Financial Results: To consider and approve the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026, along with the Limited Review Report thereon."
@@ -37,6 +34,7 @@ date,symbol,kind,text
 2027-01-12,GMBREW,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-12,HCLTECH,board,"Financial Results/Dividend: To consider and approve the financial results for the period ended December 31, 2026 and dividend"
 2027-01-12,TCS,board,"Financial Results/Dividend: To consider and approve the audited financial results of the Company for the period ended December 31, 2026 and consideration of declaration of interim dividend"
+2027-01-13,ELECON,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-01-13,ICICIGI,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-13,ICICILIFE,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-13,INFY,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
@@ -46,6 +44,7 @@ date,symbol,kind,text
 2027-01-14,HDBFS,board,"Financial Results: To consider and approve the unaudited financial results for the period ended December 31, 2026"
 2027-01-14,HDFCAMC,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-14,TECHM,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
+2027-01-15,HDFCLIFE,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-16,AXISBANK,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-16,HDFCBANK,board,"Financial Results: To consider and approve the unaudited standalone and consolidated financial results for the quarter and nine months ended December 31, 2026"
 2027-01-16,ICICIBANK,board,"Financial Results: To inter alia consider and approve the unaudited financial results (standalone and consolidated) for the quarter and nine months ending December 31, 2026"
@@ -54,6 +53,7 @@ date,symbol,kind,text
 2027-01-18,MANOMAY,board,"Bonus/Other business matters: To consider bonus and other business matters  a proposal for issue of Bonus shares and any other business as Board deem fit to discuss, with the permission of the Chairman."
 2027-01-18,ULTRACEMCO,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-19,ADANIENSOL,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
+2027-01-19,ASIANPAINT,board,"Financial Results: This is to inform you that a meeting of the Board of Directors of the Company will be held on Tuesday, 19th January 2027, inter alia, to consider the following: 1. Approval of audited standalone financial results of the Company for the quarter and nine months period ending 31st De"
 2027-01-19,ATGL,board,"Financial Results: To consider and approve the unaudited financial results for the quarter and nine months ended December 31, 2026"
 2027-01-19,LTTS,board,"Financial Results: Board Meeting Intimation for Consideration and Approval of Unaudited Standalone and Consolidated Financial Results for the quarter and Nine Months Ending December 31, 2026."
 2027-01-19,NAM-INDIA,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
@@ -79,6 +79,7 @@ date,symbol,kind,text
 2027-01-25,RML,board,"Financial Results: Rane (Madras) Ltd. has informed that the meeting of the Board of Directors of the Company is scheduled on January 25, 2026, inter alia, to consider and approve the Un-Audited Financial Results for the quarter and nine months ending December 31, 2026. Further, in accordance with Ra"
 2027-01-27,M&MFIN,board,Financial Results: Intimation of Board Meeting of Mahindra & Mahindra Financial Services Limited scheduled to be held on 27th January 2027 to consider and approve the unaudited financial results for the quarter ended 31st December 2026
 2027-01-27,SHREDIGCEM,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
+2027-01-28,ANANTRAJ,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-28,BIKAJI,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and to approve Scheme of Amalgamation of Petunt Food Processors Private Limited, Wholly-Owned Subsidiary with the Bikaji Foods International Limited"
 2027-01-28,BLUESTARCO,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-28,KFINTECH,board,"Financial Results: To consider and approve the standalone and consolidated unaudited financial results of the Company for the quarter and nine months ending December 31, 2026."
