@@ -1,8 +1,8 @@
 date,symbol,kind,text
 2026-12-22,923GS2043,ex,Interest Payment
 2026-12-22,GAIL,ex,Interim Dividend - Rs 5 Per Share
-2026-12-23,BOSCHLTD,ex,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
 2026-12-23,BOSCHLTD,ex,Bonus 3:1
+2026-12-23,BOSCHLTD,ex,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
 2026-12-24,679GS2029,ex,Interest Payment
 2026-12-24,SBCL,ex,Bonus 2:1
 2026-12-29,CANFINHOME,ex,Interim Dividend - Rs 8.50 Per Share
@@ -23,12 +23,14 @@ date,symbol,kind,text
 2027-01-06,TIPSFILMS,board,"Financial Results: To consider and approve the unaudited financial results for the quarter ended December 31, 2026"
 2027-01-07,ANANDRATHI,board,"Financial Results: i. To consider and approve and take on record the Unaudited standalone and consolidated financial results of the Company for the Third quarter and Nine months ended 31st December, 2026 after these results are reviewed by the Audit Committee of the Board.ii. Any other matter with p"
 2027-01-07,PRISMOYO,board,"Financial Results: To consider and approve the Unaudited Standalone and Consolidated Financial Results of the Company for the quarter and half year ended September 30, 2026, along with the Limited Review Report thereon."
+2027-01-07,SCPL,ex,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share
 2027-01-08,PLASTIBLEN,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-08,SAGCEM,board,"Fund Raising: We wish to inform you that a meeting of the Board of Directors of our Company will be held at the Registered Office at Plot No.111 , Road No. l 0, Jubilee Hills, Hyderabad- 500 033 on Friday, the 08th January, 2027 to consider a proposal for raising of funds by way of issuance of equit"
 2027-01-08,STYLAMIND,ex,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share
 2027-01-11,CRAMC,board,"Financial Results: Canara Robeco Asset Management Company Limited has informed the Exchange about Board Meeting to be held on January 11, 2027 to inter-alia consider and approve the Unaudited Financial results of the Company for the quarter and nine months ended December 31, 2026."
 2027-01-11,ICICIAMC,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-11,KOHINOOR,board,Fund Raising/Other business matters: To consider Fund Raising and other business matters
+2027-01-11,MONARCH,ex,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share
 2027-01-11,POONAWALLA,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-12,EIMCOELECO,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-01-12,GMBREW,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
@@ -50,6 +52,7 @@ date,symbol,kind,text
 2027-01-16,ICICIBANK,board,"Financial Results: To inter alia consider and approve the unaudited financial results (standalone and consolidated) for the quarter and nine months ending December 31, 2026"
 2027-01-16,INDIACEM,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
 2027-01-16,JKCEMENT,board,"Financial Results/Other business matters: To consider and approve the financial results for the period ended December 31, 2026 and other business matters"
+2027-01-18,JPPOWER,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-18,MANOMAY,board,"Bonus/Other business matters: To consider bonus and other business matters  a proposal for issue of Bonus shares and any other business as Board deem fit to discuss, with the permission of the Chairman."
 2027-01-18,ULTRACEMCO,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
 2027-01-19,ADANIENSOL,board,"Financial Results: To consider and approve the financial results for the period ended December 31, 2026"
